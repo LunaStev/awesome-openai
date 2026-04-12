@@ -148,6 +148,8 @@ OpenAI provides state-of-the-art language models like GPT-4, Codex, and Whisper,
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - A minimalistic autonomous AI agent that uses OpenAI and vector databases to perform tasks.
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) - An open-source framework to develop, deploy, and manage autonomous AI agents.
 - [Jarvis](https://github.com/microsoft/JARVIS) - Microsoft's project integrating LLMs with various tools to create a collaborative AI system.
+- [toprank](https://github.com/nowork-studio/toprank) - Open-source Claude Code plugin providing 9 SEO and Google Ads skills — Google Search Console, PageSpeed Insights, keyword bids, meta tags, schema markup, and CMS content pushes.
+
 
 ## Prompts & Datasets
 
