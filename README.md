@@ -148,6 +148,7 @@ OpenAI provides state-of-the-art language models like GPT-4, Codex, and Whisper,
 - [BabyAGI](https://github.com/yoheinakajima/babyagi) - A minimalistic autonomous AI agent that uses OpenAI and vector databases to perform tasks.
 - [SuperAGI](https://github.com/TransformerOptimus/SuperAGI) - An open-source framework to develop, deploy, and manage autonomous AI agents.
 - [Jarvis](https://github.com/microsoft/JARVIS) - Microsoft's project integrating LLMs with various tools to create a collaborative AI system.
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - MIT-licensed self-hosted AI API gateway in Go (Kratos) + React with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 
 ## Prompts & Datasets
 
